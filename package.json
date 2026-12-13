@@ -1,0 +1,12 @@
+{
+  "name": "daily-notes-api",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Daily notes sync API",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
